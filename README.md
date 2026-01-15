@@ -1,0 +1,1 @@
+# foolsparadise.github.io
